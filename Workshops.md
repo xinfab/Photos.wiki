@@ -5,3 +5,4 @@ Potential workshops at Xinfab:
 - drone
 - PM2.5 monitor (Sean)
 - sewing machine
+- SolidWorks (Laura, Danny, Mark)
