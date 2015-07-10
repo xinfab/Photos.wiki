@@ -2,6 +2,7 @@ Potential workshops at Xinfab:
 - CNC (Mark, Danny)
 - Laser cutting (Eva, Sean, Danny)
 - 3D printing (Sean)
+- Portable 3d printer (Lucio)
 - drone
 - PM2.5 monitor (Sean)
 - sewing machine (Danny)
