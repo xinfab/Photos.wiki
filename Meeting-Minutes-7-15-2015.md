@@ -1,3 +1,4 @@
+[Neighbor company](./#Neighborcompany)
 ## *ACTION ITEMS FROM MEETING*
 *Lucio:*
 * send information on sponsorship
@@ -37,7 +38,7 @@
 * 4,000 RMB worth of credit for machine use
 * they will pay 5,000 RMB
 
-## Neighbor company
+## Neighborcompany
 * 900RMB for three seats in the space and 180 hours/month of usage of Lucio's office
 * they want to renovate all the furniture?
 * standard fablab pricing practice: 5x price for companies (regular members vs. companies)
