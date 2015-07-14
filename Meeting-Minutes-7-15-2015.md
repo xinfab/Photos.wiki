@@ -1,4 +1,4 @@
-## *MEETING ACTION ITEMS*
+## *ACTION ITEMS FROM MEETING*
 *Lucio:*
 * send information on sponsorship
 * send email thread with the neighboring company's proposal 
