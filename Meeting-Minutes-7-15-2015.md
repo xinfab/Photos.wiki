@@ -1,4 +1,3 @@
-[Neighbor company](./#Neighborcompany)
 ## *ACTION ITEMS FROM MEETING*
 *Lucio:*
 * send information on sponsorship
